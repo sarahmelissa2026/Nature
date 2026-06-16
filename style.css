@@ -1,0 +1,609 @@
+*{
+    font-family: sans-serif;
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth; /*faz a rolagem acontecer de forma suave ao inves de ir direto*/
+}
+
+/*MENU*/
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 10px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 16px 16px rgba(0,0,0,.1);
+}
+
+header .logo{
+    color: #303134;
+    font-size: 40px;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+			
+ul.navbar a{
+    text-decoration: none;
+    font-size: 24px;
+    border-radius: 8px;
+    padding: 8px 24px;
+    color: #666;
+    line-height: 50px;
+}
+
+ul.navbar li{
+    display: inline-block; /* centraliza na horizontal */
+    margin-right: 10px;
+}
+
+header .navbar a.active,
+header .navbar a:hover{
+    color: #fff;
+    background: #586858;
+}
+
+/*HOME*/
+main.home{
+    background:url("assets/bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+section .home-texto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 9%;
+}
+
+section .home-texto h1{
+    font-size: 110px;
+	margin-top: 15%;
+}
+
+section .home-texto p{
+    font-size: 20px;
+    color: #303134;
+    margin-top: 25px;
+    line-height: 35px;
+}
+
+section .cor1{
+    color: #667558;
+    text-shadow: 2px 2px 2px #384031;
+}
+
+section .cor2{
+    color: #505C45;
+    text-shadow: 2px 2px 2px #384031;
+}
+
+section .line {
+    border-bottom: 3px solid #667558;
+    padding-bottom: 10px;
+}
+
+.home-botao{
+    margin-top: 30px;
+}
+
+.botao{
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    background:#667558;
+    color: #fff;
+    box-shadow: 0 16px 16px rgba(0,0,0,.1);
+}
+
+/*SOBRE*/
+section.about{
+    background:url("assets/bg2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 50vh;
+    margin-top: 6%;
+} 
+
+.about-texto{
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-textocoluna{
+    display: flex;
+    flex-direction: column;
+    margin-left: 4%;
+    margin-top: 2%;
+}
+
+section.about h1{
+   color: #7d8b61;
+    letter-spacing: 4px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-bottom: 25px;
+}
+
+section .about-line{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 10px;
+    font-family: sans-serif;
+}
+
+section.about h2{
+    font-family: Georgia;
+    font-size: 45px;
+    color: #505C45;
+    margin-bottom: 30px;
+}
+
+section .about-line2{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 10px;
+    font-family: Georgia;
+}
+
+section.about  p{
+    font-size: 17px;
+    line-height: 23px;
+}
+
+.about-p1{
+    color: #303134;
+}
+
+p.about-texto2{
+    margin-right: 10%;
+    margin-top: 5%;
+    color: #d8d8d0;
+    border-left: 2px solid #fff;
+    padding-left: 25px;
+}
+
+section.about2{
+    background:url("assets/bg3.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 40vh;
+    margin-top: 1%;
+}
+
+section.about2 h1{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    color: #505C45;
+    font-family: Georgia;
+    padding-top: 1%;
+}
+
+.about-texto3{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    padding-top: 8%;
+}
+
+section.about2 h2{
+    color: #505C45;
+    font-family: Georgia;
+    font-size: 17px;
+}
+
+section.about2 p{
+    font-size: 12px;
+    line-height: 20px;
+    padding-top: 5%;
+    color: #303134;
+}
+
+/*ESPECIFICAÇÕES*/
+main.details{
+    background:url("assets/bg4.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.details-texto{
+	display: flex;
+}
+
+/*esquerda*/
+.details-esquerda{
+    width: 35%;
+    margin-top: 7%;
+    margin-left: 5%;
+}
+
+.details-esquerda h1{
+    color: #7d8b61;
+    letter-spacing: 4px;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-bottom: 25px;
+}
+
+.details-line{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 10px;
+    font-family: sans-serif;
+} 
+
+.details-esquerda h2{
+    font-family: Georgia;
+    font-size: 50px;
+    color: #505C45;
+    margin-bottom: 25px;
+}
+
+.details-line2{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 10px;
+    font-family: Georgia;
+}
+
+.details-esquerda p{
+    font-size: 17px;
+    color: #303134;
+    line-height: 25px;
+}
+
+/*direita*/
+.details-direita{
+    flex: 1;
+    margin-right: 5%;
+    margin-top: 7%;
+}
+
+.details-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+    
+.details-title h3{
+    color: #7d8b61;
+    letter-spacing: 4px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+    
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4, 23%);
+    gap: 25px;
+}
+    
+.card{
+    background: #fbfaf6;
+    border: 1px solid #e4e2d7;
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+	box-shadow: 0 16px 16px rgba(0,0,0,.1);
+}
+
+.icon{
+    width: 85px;
+    height: 85px;
+    border: 1px solid #d8d8d0;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+    
+.card span{
+    color: #6f7c5b;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+    
+.card h4{
+    color: #314c3f;
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+        
+.card p{
+    color: #555;
+    line-height: 1.7;
+    font-size: 15px;
+} 
+
+/*IMPACTOS*/
+main.impacts{
+    background:url("assets/bg5.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.impacts-texto{
+	display: flex;
+    flex-direction: column;
+    margin-left: 10%;
+}
+
+.impacts-texto h1{
+	color: #7d8b61;
+    letter-spacing: 4px;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-bottom: 4px;
+    margin-top: 10%;
+}	
+
+.impacts-line{
+    border-bottom: 1px solid #667558;
+	padding-bottom: 3px;
+}
+
+.impacts h2{
+	font-family: Georgia;
+	font-size: 45px;
+    color: #505C45;
+	margin-bottom: 30px;
+	padding-top: 10px;
+}
+
+.impacts-line2{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 3px;
+    font-family: Georgia;
+}
+    
+main.impacts p{
+	font-size: 15px;
+	line-height: 20px;
+	color: #303134;
+}
+
+.impacts-cardtitle{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+.impacts-cards{
+    display: flex;
+    margin-top: 2%;
+    margin-left: 5%;
+    gap: 50px;
+}
+
+.impacts-cards img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.impacts-cards h1{
+    color: #7d8b61;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-bottom: 4px;
+}
+
+.impacts-card1, .impacts-card2{
+    width: 400px;
+    height: 450px;
+    background: #fbfaf6;
+    border: 1px solid  #7d8b61;
+    border-radius: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    box-shadow: 0 16px 16px rgba(0,0,0,.1);
+}
+
+.impacts-cards h2{
+	font-family: sans-serif;
+	color: #7d8b61;
+	font-size: 16px;
+	margin-top:20px;
+    margin-bottom:5px;
+}
+
+
+
+/*GALERIA*/
+section.gallery{
+    background:url("assets/bg6.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 95vh;
+}
+
+.gallery-content{
+    display: flex;
+}
+
+.gallery-text{
+    width: 30%;
+    margin-top: 7%;
+    margin-left: 5%;
+}
+
+.gallery-text h1{
+    font-family: Georgia;
+    font-size: 90px;
+    color: #505C45;
+    margin-bottom: 25px;
+	margin-top: 15%;
+}
+
+.gallery-line{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 10px;
+    font-family: Georgia;
+}
+
+.gallery-text p{
+    font-size: 20px;
+    color: #303134;
+    line-height: 25px;
+    margin-top: 8%;
+    line-height: 35px;
+}
+
+.gallery-imgs{
+    margin-top: 10%;
+    margin-right: 5%;
+}
+
+.gallery-imgs1{
+    display: grid;
+    grid-template-columns: repeat(3, 23%);
+    gap: 8%;
+}
+
+.gallery-img{
+    border-radius: 5%;
+    width: 130%;
+    max-height: 100vh;
+    transition: 0.3s;
+}
+
+.gallery-img:hover{
+    transform: translateY(-8px);
+	box-shadow: 0 16px 16px rgba(0,0,0,.1);
+}
+
+.gallery-imgs2{
+    display: grid;
+    grid-template-columns: repeat(3, 25%);
+    gap: 8%;
+    margin-top: 1%;
+}
+
+/*CREDITOS*/
+section.credits{
+    background:url("assets/bg8.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+section .credits-texto{
+    display: flex;
+    justify-content: right;
+    margin-right: 20%;
+}
+
+section .credits-texto h1{
+    font-size: 80px;
+    color: #505C45;
+    margin-top: 10%;
+    margin-bottom: 30px;
+}
+
+.credits-line{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 10px;
+    font-family: Georgia;
+}
+
+.credits-cards{
+    display: flex;
+    justify-content: right;
+    margin-top: 3%;
+    margin-right: 10%;
+    gap: 5%;
+}
+
+.credits-card{
+    background: #fbfaf6;
+    border: 1px solid  #7d8b61;
+    border-radius: 30px;
+    padding-bottom: 5%;
+    text-align: center;
+    width: 22%;
+    transition: 0.3s;
+}
+
+.credits-card:hover{
+    transform: translateY(-8px);
+	box-shadow: 0 16px 16px rgba(0,0,0,.1);
+}
+
+.credits-card img{
+    border-radius: 50%;
+    width: 25%;
+    margin-top: 10%;
+    margin-bottom: 7%;
+}
+
+.credits-card h2{
+    color: #7d8b61;
+    letter-spacing: 2px;
+    font-size: 30px;
+    margin-bottom: 10%;
+}
+
+.credits-line2{
+    border-bottom: 1px solid #667558;
+    padding-bottom: 25px;
+}
+
+.credits-card li{
+    font-size: 25px;
+    color: #303134;
+    text-align: justify;
+    margin-left: 20%;
+    margin-top: 5%;
+    letter-spacing: 4px;
+}
+
+/*RODAPÉ*/
+footer .hr{
+    height:1px;
+    background:#667558;
+    margin-bottom: 30px;
+}
+
+footer div{
+	text-align: right;
+}
+
+footer img{
+	width: 50px;
+	height: 50px;
+}
+
+footer h5{
+	text-align: center;	
+}
